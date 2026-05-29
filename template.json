@@ -1,5 +1,440 @@
 [
     {
+        "path": "augments/idols/bear idol.mp3",
+        "tts_text": "bear idol",
+        "ssml_text": "<prosody rate='fast'>bear idol</prosody>"
+    },
+    {
+        "path": "augments/idols/boar idol.mp3",
+        "tts_text": "boar idol",
+        "ssml_text": "<prosody rate='fast'>boar idol</prosody>"
+    },
+    {
+        "path": "augments/idols/cat idol.mp3",
+        "tts_text": "cat idol",
+        "ssml_text": "<prosody rate='fast'>cat idol</prosody>"
+    },
+    {
+        "path": "augments/idols/fox idol.mp3",
+        "tts_text": "fox idol",
+        "ssml_text": "<prosody rate='fast'>fox idol</prosody>"
+    },
+    {
+        "path": "augments/idols/hawk idol.mp3",
+        "tts_text": "hawk idol",
+        "ssml_text": "<prosody rate='fast'>hawk idol</prosody>"
+    },
+    {
+        "path": "augments/idols/idol of eeshta.mp3",
+        "tts_text": "idol of eeshta",
+        "ssml_text": "<prosody rate='fast'>idol of eeshta</prosody>"
+    },
+    {
+        "path": "augments/idols/idol of egrin.mp3",
+        "tts_text": "idol of egrin",
+        "ssml_text": "<prosody rate='fast'>idol of egrin</prosody>"
+    },
+    {
+        "path": "augments/idols/idol of grold.mp3",
+        "tts_text": "idol of grold",
+        "ssml_text": "<prosody rate='fast'>idol of grold</prosody>"
+    },
+    {
+        "path": "augments/idols/idol of maxarius.mp3",
+        "tts_text": "idol of maxarius",
+        "ssml_text": "<prosody rate='fast'>idol of maxarius</prosody>"
+    },
+    {
+        "path": "augments/idols/idol of ralakesh.mp3",
+        "tts_text": "idol of ralakesh",
+        "ssml_text": "<prosody rate='fast'>idol of ralakesh</prosody>"
+    },
+    {
+        "path": "augments/idols/idol of sirrius.mp3",
+        "tts_text": "idol of sirrius",
+        "ssml_text": "<prosody rate='fast'>idol of sirrius</prosody>"
+    },
+    {
+        "path": "augments/idols/idol of thruldana.mp3",
+        "tts_text": "idol of thruldana",
+        "ssml_text": "<prosody rate='fast'>idol of thruldana</prosody>"
+    },
+    {
+        "path": "augments/idols/owl idol.mp3",
+        "tts_text": "owl idol",
+        "ssml_text": "<prosody rate='fast'>owl idol</prosody>"
+    },
+    {
+        "path": "augments/idols/ox idol.mp3",
+        "tts_text": "ox idol",
+        "ssml_text": "<prosody rate='fast'>ox idol</prosody>"
+    },
+    {
+        "path": "augments/idols/panther idol.mp3",
+        "tts_text": "panther idol",
+        "ssml_text": "<prosody rate='fast'>panther idol</prosody>"
+    },
+    {
+        "path": "augments/idols/primate idol.mp3",
+        "tts_text": "primate idol",
+        "ssml_text": "<prosody rate='fast'>primate idol</prosody>"
+    },
+    {
+        "path": "augments/idols/rabbit idol.mp3",
+        "tts_text": "rabbit idol",
+        "ssml_text": "<prosody rate='fast'>rabbit idol</prosody>"
+    },
+    {
+        "path": "augments/idols/snake idol.mp3",
+        "tts_text": "snake idol",
+        "ssml_text": "<prosody rate='fast'>snake idol</prosody>"
+    },
+    {
+        "path": "augments/idols/stag idol.mp3",
+        "tts_text": "stag idol",
+        "ssml_text": "<prosody rate='fast'>stag idol</prosody>"
+    },
+    {
+        "path": "augments/idols/stoat idol.mp3",
+        "tts_text": "stoat idol",
+        "ssml_text": "<prosody rate='fast'>stoat idol</prosody>"
+    },
+    {
+        "path": "augments/idols/wolf idol.mp3",
+        "tts_text": "wolf idol",
+        "ssml_text": "<prosody rate='fast'>wolf idol</prosody>"
+    },
+    {
+        "path": "augments/runes/adept rune.mp3",
+        "tts_text": "adept rune",
+        "ssml_text": "<prosody rate='fast'>adept rune</prosody>"
+    },
+    {
+        "path": "augments/runes/body rune.mp3",
+        "tts_text": "body rune",
+        "ssml_text": "<prosody rate='fast'>body rune</prosody>"
+    },
+    {
+        "path": "augments/runes/charging rune.mp3",
+        "tts_text": "charging rune",
+        "ssml_text": "<prosody rate='fast'>charging rune</prosody>"
+    },
+    {
+        "path": "augments/runes/desert rune.mp3",
+        "tts_text": "desert rune",
+        "ssml_text": "<prosody rate='fast'>desert rune</prosody>"
+    },
+    {
+        "path": "augments/runes/glacial rune.mp3",
+        "tts_text": "glacial rune",
+        "ssml_text": "<prosody rate='fast'>glacial rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater adept rune.mp3",
+        "tts_text": "greater adept rune",
+        "ssml_text": "<prosody rate='fast'>greater adept rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater body rune.mp3",
+        "tts_text": "greater body rune",
+        "ssml_text": "<prosody rate='fast'>greater body rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater charging rune.mp3",
+        "tts_text": "greater charging rune",
+        "ssml_text": "<prosody rate='fast'>greater charging rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater desert rune.mp3",
+        "tts_text": "greater desert rune",
+        "ssml_text": "<prosody rate='fast'>greater desert rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater glacial rune.mp3",
+        "tts_text": "greater glacial rune",
+        "ssml_text": "<prosody rate='fast'>greater glacial rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater inspiration rune.mp3",
+        "tts_text": "greater inspiration rune",
+        "ssml_text": "<prosody rate='fast'>greater inspiration rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater iron rune.mp3",
+        "tts_text": "greater iron rune",
+        "ssml_text": "<prosody rate='fast'>greater iron rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater mind rune.mp3",
+        "tts_text": "greater mind rune",
+        "ssml_text": "<prosody rate='fast'>greater mind rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater rebirth rune.mp3",
+        "tts_text": "greater rebirth rune",
+        "ssml_text": "<prosody rate='fast'>greater rebirth rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater resolve rune.mp3",
+        "tts_text": "greater resolve rune",
+        "ssml_text": "<prosody rate='fast'>greater resolve rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater robust rune.mp3",
+        "tts_text": "greater robust rune",
+        "ssml_text": "<prosody rate='fast'>greater robust rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater rune of alacrity.mp3",
+        "tts_text": "greater alacrity rune",
+        "ssml_text": "<prosody rate='fast'>greater alacrity rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater rune of leadership.mp3",
+        "tts_text": "greater leadership rune",
+        "ssml_text": "<prosody rate='fast'>greater leadership rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater rune of nobility.mp3",
+        "tts_text": "greater nobility rune",
+        "ssml_text": "<prosody rate='fast'>greater nobility rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater rune of tithing.mp3",
+        "tts_text": "greater tithing rune",
+        "ssml_text": "<prosody rate='fast'>greater tithing rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater stone rune.mp3",
+        "tts_text": "greater stone rune",
+        "ssml_text": "<prosody rate='fast'>greater stone rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater storm rune.mp3",
+        "tts_text": "greater storm rune",
+        "ssml_text": "<prosody rate='fast'>greater storm rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater vision rune.mp3",
+        "tts_text": "greater vision rune",
+        "ssml_text": "<prosody rate='fast'>greater vision rune</prosody>"
+    },
+    {
+        "path": "augments/runes/greater ward rune.mp3",
+        "tts_text": "greater ward rune",
+        "ssml_text": "<prosody rate='fast'>greater ward rune</prosody>"
+    },
+    {
+        "path": "augments/runes/inspiration rune.mp3",
+        "tts_text": "inspiration rune",
+        "ssml_text": "<prosody rate='fast'>inspiration rune</prosody>"
+    },
+    {
+        "path": "augments/runes/iron rune.mp3",
+        "tts_text": "iron rune",
+        "ssml_text": "<prosody rate='fast'>iron rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser adept rune.mp3",
+        "tts_text": "lesser adept rune",
+        "ssml_text": "<prosody rate='fast'>lesser adept rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser body rune.mp3",
+        "tts_text": "lesser body rune",
+        "ssml_text": "<prosody rate='fast'>lesser body rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser charging rune.mp3",
+        "tts_text": "lesser charging rune",
+        "ssml_text": "<prosody rate='fast'>lesser charging rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser desert rune.mp3",
+        "tts_text": "lesser desert rune",
+        "ssml_text": "<prosody rate='fast'>lesser desert rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser glacial rune.mp3",
+        "tts_text": "lesser glacial rune",
+        "ssml_text": "<prosody rate='fast'>lesser glacial rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser inspiration rune.mp3",
+        "tts_text": "lesser inspiration rune",
+        "ssml_text": "<prosody rate='fast'>lesser inspiration rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser iron rune.mp3",
+        "tts_text": "lesser iron rune",
+        "ssml_text": "<prosody rate='fast'>lesser iron rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser mind rune.mp3",
+        "tts_text": "lesser mind rune",
+        "ssml_text": "<prosody rate='fast'>lesser mind rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser rebirth rune.mp3",
+        "tts_text": "lesser rebirth rune",
+        "ssml_text": "<prosody rate='fast'>lesser rebirth rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser resolve rune.mp3",
+        "tts_text": "lesser resolve rune",
+        "ssml_text": "<prosody rate='fast'>lesser resolve rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser robust rune.mp3",
+        "tts_text": "lesser robust rune",
+        "ssml_text": "<prosody rate='fast'>lesser robust rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser stone rune.mp3",
+        "tts_text": "lesser stone rune",
+        "ssml_text": "<prosody rate='fast'>lesser stone rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser storm rune.mp3",
+        "tts_text": "lesser storm rune",
+        "ssml_text": "<prosody rate='fast'>lesser storm rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser vision rune.mp3",
+        "tts_text": "lesser vision rune",
+        "ssml_text": "<prosody rate='fast'>lesser vision rune</prosody>"
+    },
+    {
+        "path": "augments/runes/lesser ward rune.mp3",
+        "tts_text": "lesser ward rune",
+        "ssml_text": "<prosody rate='fast'>lesser ward rune</prosody>"
+    },
+    {
+        "path": "augments/runes/mind rune.mp3",
+        "tts_text": "mind rune",
+        "ssml_text": "<prosody rate='fast'>mind rune</prosody>"
+    },
+    {
+        "path": "augments/runes/rebirth rune.mp3",
+        "tts_text": "rebirth rune",
+        "ssml_text": "<prosody rate='fast'>rebirth rune</prosody>"
+    },
+    {
+        "path": "augments/runes/resolve rune.mp3",
+        "tts_text": "resolve rune",
+        "ssml_text": "<prosody rate='fast'>resolve rune</prosody>"
+    },
+    {
+        "path": "augments/runes/robust rune.mp3",
+        "tts_text": "robust rune",
+        "ssml_text": "<prosody rate='fast'>robust rune</prosody>"
+    },
+    {
+        "path": "augments/runes/stone rune.mp3",
+        "tts_text": "stone rune",
+        "ssml_text": "<prosody rate='fast'>stone rune</prosody>"
+    },
+    {
+        "path": "augments/runes/storm rune.mp3",
+        "tts_text": "storm rune",
+        "ssml_text": "<prosody rate='fast'>storm rune</prosody>"
+    },
+    {
+        "path": "augments/runes/vision rune.mp3",
+        "tts_text": "vision rune",
+        "ssml_text": "<prosody rate='fast'>vision rune</prosody>"
+    },
+    {
+        "path": "augments/runes/ward rune.mp3",
+        "tts_text": "ward rune",
+        "ssml_text": "<prosody rate='fast'>ward rune</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of atmohua.mp3",
+        "tts_text": "soul core of atmohua",
+        "ssml_text": "<prosody rate='fast'>soul core of atmohua</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of azcapa.mp3",
+        "tts_text": "soul core of azcapa",
+        "ssml_text": "<prosody rate='fast'>soul core of azcapa</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of cholotl.mp3",
+        "tts_text": "soul core of cholotl",
+        "ssml_text": "<prosody rate='fast'>soul core of cholotl</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of citaqualotl.mp3",
+        "tts_text": "soul core of citaqualotl",
+        "ssml_text": "<prosody rate='fast'>soul core of citaqualotl</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of citaqualotl.mp3",
+        "tts_text": "soul core of citaqualotl",
+        "ssml_text": "<prosody rate='fast'>soul core of citaqualotl</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of jiquani.mp3",
+        "tts_text": "soul core of jiquani",
+        "ssml_text": "<prosody rate='fast'>soul core of jiquani</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of jiquani.mp3",
+        "tts_text": "soul core of jiquani",
+        "ssml_text": "<prosody rate='fast'>soul core of jiquani</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of opiloti.mp3",
+        "tts_text": "soul core of opiloti",
+        "ssml_text": "<prosody rate='fast'>soul core of opiloti</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of puhuarte.mp3",
+        "tts_text": "soul core of puhuarte",
+        "ssml_text": "<prosody rate='fast'>soul core of puhuarte</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of quipolatl.mp3",
+        "tts_text": "soul core of quipolatl",
+        "ssml_text": "<prosody rate='fast'>soul core of quipolatl</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of tacati.mp3",
+        "tts_text": "soul core of tacati",
+        "ssml_text": "<prosody rate='fast'>soul core of tacati</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of ticaba.mp3",
+        "tts_text": "soul core of ticaba",
+        "ssml_text": "<prosody rate='fast'>soul core of ticaba</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of topotante.mp3",
+        "tts_text": "soul core of topotante",
+        "ssml_text": "<prosody rate='fast'>soul core of topotante</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of tzamoto.mp3",
+        "tts_text": "soul core of tzamoto",
+        "ssml_text": "<prosody rate='fast'>soul core of tzamoto</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of xopec.mp3",
+        "tts_text": "soul core of xopec",
+        "ssml_text": "<prosody rate='fast'>soul core of xopec</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of zalatl.mp3",
+        "tts_text": "soul core of zalatl",
+        "ssml_text": "<prosody rate='fast'>soul core of zalatl</prosody>"
+    },
+    {
+        "path": "augments/soul cores/soul core of zantipi.mp3",
+        "tts_text": "soul core of zantipi",
+        "ssml_text": "<prosody rate='fast'>soul core of zantipi</prosody>"
+    },
+    {
         "path": "basetypes/1h maces/bandit mace.mp3",
         "tts_text": "bandit mace",
         "ssml_text": "<prosody rate='fast'>bandit mace</prosody>"
@@ -168,6 +603,11 @@
         "path": "basetypes/amulets/lunar amulet.mp3",
         "tts_text": "lunar amulet",
         "ssml_text": "<prosody rate='fast'>lunar amulet</prosody>"
+    },
+    {
+        "path": "basetypes/amulets/pearlescent amulet.mp3",
+        "tts_text": "pearlescent amulet",
+        "ssml_text": "<prosody rate='fast'>pearlescent amulet</prosody>"
     },
     {
         "path": "basetypes/amulets/solar amulet.mp3",
@@ -533,6 +973,36 @@
         "path": "basetypes/inscribed ultimatum 7 trials.mp3",
         "tts_text": "inscribed ultimatum 7 trials",
         "ssml_text": "<prosody rate='fast'>inscribed ultimatum 7 trials</prosody>"
+    },
+    {
+        "path": "basetypes/jewels/emerald jewel.mp3",
+        "tts_text": "emerald jewel",
+        "ssml_text": "<prosody rate='fast'>emerald jewel</prosody>"
+    },
+    {
+        "path": "basetypes/jewels/ruby jewel.mp3",
+        "tts_text": "ruby jewel",
+        "ssml_text": "<prosody rate='fast'>ruby jewel</prosody>"
+    },
+    {
+        "path": "basetypes/jewels/sapphire jewel.mp3",
+        "tts_text": "sapphire jewel",
+        "ssml_text": "<prosody rate='fast'>sapphire jewel</prosody>"
+    },
+    {
+        "path": "basetypes/jewels/time lost emerald jewel.mp3",
+        "tts_text": "time lost emerald",
+        "ssml_text": "<prosody rate='fast'>time lost emerald</prosody>"
+    },
+    {
+        "path": "basetypes/jewels/time lost ruby jewel.mp3",
+        "tts_text": "time lost ruby",
+        "ssml_text": "<prosody rate='fast'>time lost ruby</prosody>"
+    },
+    {
+        "path": "basetypes/jewels/time lost sapphire jewel.mp3",
+        "tts_text": "time lost sapphire",
+        "ssml_text": "<prosody rate='fast'>time lost sapphire</prosody>"
     },
     {
         "path": "basetypes/quarterstaves/barrier quarterstaff.mp3",
@@ -930,6 +1400,76 @@
         "ssml_text": "<prosody rate='fast'>voltaic staff</prosody>"
     },
     {
+        "path": "basetypes/talismans/changeling talisman.mp3",
+        "tts_text": "changeling talisman",
+        "ssml_text": "<prosody rate='fast'>changeling talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/cinderbark talisman.mp3",
+        "tts_text": "cinderbark talisman",
+        "ssml_text": "<prosody rate='fast'>cinderbark talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/condemned talisman.mp3",
+        "tts_text": "condemned talisman",
+        "ssml_text": "<prosody rate='fast'>condemned talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/cruel talisman.mp3",
+        "tts_text": "cruel talisman",
+        "ssml_text": "<prosody rate='fast'>cruel talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/familial talisman.mp3",
+        "tts_text": "familial talisman",
+        "ssml_text": "<prosody rate='fast'>familial talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/frenzied talisman.mp3",
+        "tts_text": "frenzied talisman",
+        "ssml_text": "<prosody rate='fast'>frenzied talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/fury talisman.mp3",
+        "tts_text": "fury talisman",
+        "ssml_text": "<prosody rate='fast'>fury talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/howling talisman.mp3",
+        "tts_text": "howling talisman",
+        "ssml_text": "<prosody rate='fast'>howling talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/lumbering talisman.mp3",
+        "tts_text": "lumbering talisman",
+        "ssml_text": "<prosody rate='fast'>lumbering talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/nettle talisman.mp3",
+        "tts_text": "nettle talisman",
+        "ssml_text": "<prosody rate='fast'>nettle talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/primal talisman.mp3",
+        "tts_text": "primal talisman",
+        "ssml_text": "<prosody rate='fast'>primal talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/rabid talisman.mp3",
+        "tts_text": "rabid talisman",
+        "ssml_text": "<prosody rate='fast'>rabid talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/vicious talisman.mp3",
+        "tts_text": "vicious talisman",
+        "ssml_text": "<prosody rate='fast'>vicious talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/voltfang talisman.mp3",
+        "tts_text": "voltfang talisman",
+        "ssml_text": "<prosody rate='fast'>voltfang talisman</prosody>"
+    },
+    {
         "path": "basetypes/wands/attuned wand.mp3",
         "tts_text": "attuned wand",
         "ssml_text": "<prosody rate='fast'>attuned wand</prosody>"
@@ -963,6 +1503,86 @@
         "path": "basetypes/wands/withered wand.mp3",
         "tts_text": "withered wand",
         "ssml_text": "<prosody rate='fast'>withered wand</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 1.mp3",
+        "tts_text": "t1 waystone",
+        "ssml_text": "<prosody rate='fast'>t1 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 2.mp3",
+        "tts_text": "t2 waystone",
+        "ssml_text": "<prosody rate='fast'>t2 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 3.mp3",
+        "tts_text": "t3 waystone",
+        "ssml_text": "<prosody rate='fast'>t3 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 4.mp3",
+        "tts_text": "t4 waystone",
+        "ssml_text": "<prosody rate='fast'>t4 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 5.mp3",
+        "tts_text": "t5 waystone",
+        "ssml_text": "<prosody rate='fast'>t5 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 6.mp3",
+        "tts_text": "t6 waystone",
+        "ssml_text": "<prosody rate='fast'>t6 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 7.mp3",
+        "tts_text": "t7 waystone",
+        "ssml_text": "<prosody rate='fast'>t7 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 8.mp3",
+        "tts_text": "t8 waystone",
+        "ssml_text": "<prosody rate='fast'>t8 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 9.mp3",
+        "tts_text": "t9 waystone",
+        "ssml_text": "<prosody rate='fast'>t9 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 10.mp3",
+        "tts_text": "t10 waystone",
+        "ssml_text": "<prosody rate='fast'>t10 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 11.mp3",
+        "tts_text": "t11 waystone",
+        "ssml_text": "<prosody rate='fast'>t11 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 12.mp3",
+        "tts_text": "t12 waystone",
+        "ssml_text": "<prosody rate='fast'>t12 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 13.mp3",
+        "tts_text": "t13 waystone",
+        "ssml_text": "<prosody rate='fast'>t13 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 14.mp3",
+        "tts_text": "t14 waystone",
+        "ssml_text": "<prosody rate='fast'>t14 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 15.mp3",
+        "tts_text": "t15 waystone",
+        "ssml_text": "<prosody rate='fast'>t15 waystone</prosody>"
+    },
+    {
+        "path": "classes/waystones/waystone tier 16.mp3",
+        "tts_text": "t16 waystone",
+        "ssml_text": "<prosody rate='fast'>t16 waystone</prosody>"
     },
     {
         "path": "classes/1h mace magic.mp3",
@@ -1118,6 +1738,11 @@
         "path": "classes/focus rare.mp3",
         "tts_text": "rare focus",
         "ssml_text": "<prosody rate='fast'>rare focus</prosody>"
+    },
+    {
+        "path": "classes/gold.mp3",
+        "tts_text": "gold",
+        "ssml_text": ""
     },
     {
         "path": "classes/greater essence.mp3",
@@ -1430,9 +2055,454 @@
         "ssml_text": "<prosody rate='fast'>preserved rib</prosody>"
     },
     {
-        "path": "currency/abyss/preserved vertebrae.mp3",
-        "tts_text": "preserved vertebrae",
-        "ssml_text": "<prosody rate='fast'>preserved vertebrae</prosody>"
+        "path": "currency/expedition/verisium.mp3",
+        "tts_text": "verisium",
+        "ssml_text": "<prosody rate='fast'>verisium</prosody>"
+    },
+    {
+        "path": "currency/expedition/exceptional verisium.mp3",
+        "tts_text": "exceptional verisium",
+        "ssml_text": "<prosody rate='fast'>exceptional verisium</prosody>"
+    },
+    {
+        "path": "currency/expedition/medveds crest of the circle.mp3",
+        "tts_text": "medveds crest of the circle",
+        "ssml_text": "<prosody rate='fast'>medveds crest of the circle</prosody>"
+    },
+    {
+        "path": "currency/expedition/voranas crest of the scythe.mp3",
+        "tts_text": "voranas crest of the scythe",
+        "ssml_text": "<prosody rate='fast'>voranas crest of the scythe</prosody>"
+    },
+    {
+        "path": "currency/expedition/uhtreds crest of the chalice.mp3",
+        "tts_text": "uhtreds crest of the chalice",
+        "ssml_text": "<prosody rate='fast'>uhtreds crest of the chalice</prosody>"
+    },
+    {
+        "path": "currency/expedition/olroths crest of the sun.mp3",
+        "tts_text": "olroths crest of the sun",
+        "ssml_text": "<prosody rate='fast'>olroths crest of the sun</prosody>"
+    },
+    {
+        "path": "currency/expedition/runic alloy.mp3",
+        "tts_text": "runic alloy",
+        "ssml_text": "<prosody rate='fast'>runic alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/adaptive alloy.mp3",
+        "tts_text": "adaptive alloy",
+        "ssml_text": "<prosody rate='fast'>adaptive alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/protective alloy.mp3",
+        "tts_text": "protective alloy",
+        "ssml_text": "<prosody rate='fast'>protective alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/expansive alloy.mp3",
+        "tts_text": "expansive alloy",
+        "ssml_text": "<prosody rate='fast'>expansive alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/swift alloy.mp3",
+        "tts_text": "swift alloy",
+        "ssml_text": "<prosody rate='fast'>swift alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/cyclonic alloy.mp3",
+        "tts_text": "cyclonic alloy",
+        "ssml_text": "<prosody rate='fast'>cyclonic alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/prismatic alloy.mp3",
+        "tts_text": "prismatic alloy",
+        "ssml_text": "<prosody rate='fast'>prismatic alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/mystic alloy.mp3",
+        "tts_text": "mystic alloy",
+        "ssml_text": "<prosody rate='fast'>mystic alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/sovereign alloy.mp3",
+        "tts_text": "sovereign alloy",
+        "ssml_text": "<prosody rate='fast'>sovereign alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/celestial alloy.mp3",
+        "tts_text": "celestial alloy",
+        "ssml_text": "<prosody rate='fast'>celestial alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/venerable starlit ore.mp3",
+        "tts_text": "venerable starlit ore",
+        "ssml_text": "<prosody rate='fast'>venerable starlit ore</prosody>"
+    },
+    {
+        "path": "currency/expedition/revered starlit ore.mp3",
+        "tts_text": "revered starlit ore",
+        "ssml_text": "<prosody rate='fast'>revered starlit ore</prosody>"
+    },
+    {
+        "path": "currency/expedition/veridical starlit ore.mp3",
+        "tts_text": "veridical starlit ore",
+        "ssml_text": "<prosody rate='fast'>veridical starlit ore</prosody>"
+    },
+    {
+        "path": "currency/expedition/warding starlit ore.mp3",
+        "tts_text": "warding starlit ore",
+        "ssml_text": "<prosody rate='fast'>warding starlit ore</prosody>"
+    },
+    {
+        "path": "currency/expedition/starlit ore.mp3",
+        "tts_text": "starlit ore",
+        "ssml_text": "<prosody rate='fast'>starlit ore</prosody>"
+    },
+    {
+        "path": "currency/expedition/blazing flux.mp3",
+        "tts_text": "blazing flux",
+        "ssml_text": "<prosody rate='fast'>blazing flux</prosody>"
+    },
+    {
+        "path": "currency/expedition/chilling flux.mp3",
+        "tts_text": "chilling flux",
+        "ssml_text": "<prosody rate='fast'>chilling flux</prosody>"
+    },
+    {
+        "path": "currency/expedition/crackling flux.mp3",
+        "tts_text": "crackling flux",
+        "ssml_text": "<prosody rate='fast'>crackling flux</prosody>"
+    },
+    {
+        "path": "currency/expedition/void flux.mp3",
+        "tts_text": "void flux",
+        "ssml_text": "<prosody rate='fast'>void flux</prosody>"
+    },
+    {
+        "path": "currency/expedition/cryptic key.mp3",
+        "tts_text": "cryptic key",
+        "ssml_text": "<prosody rate='fast'>cryptic key</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 5.mp3",
+        "tts_text": "flux level 5",
+        "ssml_text": "<prosody rate='fast'>flux level 5</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 6.mp3",
+        "tts_text": "flux level 6",
+        "ssml_text": "<prosody rate='fast'>flux level 6</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 7.mp3",
+        "tts_text": "flux level 7",
+        "ssml_text": "<prosody rate='fast'>flux level 7</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 8.mp3",
+        "tts_text": "flux level 8",
+        "ssml_text": "<prosody rate='fast'>flux level 8</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 9.mp3",
+        "tts_text": "flux level 9",
+        "ssml_text": "<prosody rate='fast'>flux level 9</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 10.mp3",
+        "tts_text": "flux level 10",
+        "ssml_text": "<prosody rate='fast'>flux level 10</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 11.mp3",
+        "tts_text": "flux level 11",
+        "ssml_text": "<prosody rate='fast'>flux level 11</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 12.mp3",
+        "tts_text": "flux level 12",
+        "ssml_text": "<prosody rate='fast'>flux level 12</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 13.mp3",
+        "tts_text": "flux level 13",
+        "ssml_text": "<prosody rate='fast'>flux level 13</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 14.mp3",
+        "tts_text": "flux level 14",
+        "ssml_text": "<prosody rate='fast'>flux level 14</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 15.mp3",
+        "tts_text": "flux level 15",
+        "ssml_text": "<prosody rate='fast'>flux level 15</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 16.mp3",
+        "tts_text": "flux level 16",
+        "ssml_text": "<prosody rate='fast'>flux level 16</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 17.mp3",
+        "tts_text": "flux level 17",
+        "ssml_text": "<prosody rate='fast'>flux level 17</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 18.mp3",
+        "tts_text": "flux level 18",
+        "ssml_text": "<prosody rate='fast'>flux level 18</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 19.mp3",
+        "tts_text": "flux level 19",
+        "ssml_text": "<prosody rate='fast'>flux level 19</prosody>"
+    },
+    {
+        "path": "currency/expedition/thaumaturgic flux level 20.mp3",
+        "tts_text": "flux level 20",
+        "ssml_text": "<prosody rate='fast'>flux level 20</prosody>"
+    },
+    {
+        "path": "currency/expedition/transcendent alloy.mp3",
+        "tts_text": "transcendent alloy",
+        "ssml_text": "<prosody rate='fast'>transcendent alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/the runebinders alloy.mp3",
+        "tts_text": "runebinders alloy",
+        "ssml_text": "<prosody rate='fast'>runebinders alloy</prosody>"
+    },
+    {
+        "path": "currency/expedition/the runefathers alloy.mp3",
+        "tts_text": "runefathers alloy",
+        "ssml_text": "<prosody rate='fast'>runefathers alloy</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of abyssal echoes.mp3",
+        "tts_text": "omen of abyssal echoes",
+        "ssml_text": "<prosody rate='fast'>omen of abyssal echoes</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of amelioration.mp3",
+        "tts_text": "omen of amelioration",
+        "ssml_text": "<prosody rate='fast'>omen of amelioration</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of answered prayers.mp3",
+        "tts_text": "omen of answered prayers",
+        "ssml_text": "<prosody rate='fast'>omen of answered prayers</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of bartering.mp3",
+        "tts_text": "omen of bartering",
+        "ssml_text": "<prosody rate='fast'>omen of bartering</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of catalysing exaltation.mp3",
+        "tts_text": "omen of catalysing exaltation",
+        "ssml_text": "<prosody rate='fast'>omen of catalysing exaltation</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of chance.mp3",
+        "tts_text": "omen of chance",
+        "ssml_text": "<prosody rate='fast'>omen of chance</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of chaotic monsters.mp3",
+        "tts_text": "omen of chaotic monsters",
+        "ssml_text": "<prosody rate='fast'>omen of chaotic monsters</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of chaotic quantity.mp3",
+        "tts_text": "omen of chaotic quantity",
+        "ssml_text": "<prosody rate='fast'>omen of chaotic quantity</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of chaotic rarity.mp3",
+        "tts_text": "omen of chaotic rarity",
+        "ssml_text": "<prosody rate='fast'>omen of chaotic rarity</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of dextral annulment.mp3",
+        "tts_text": "omen of dextral annulment",
+        "ssml_text": "<prosody rate='fast'>omen of dextral annulment</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of dextral crystallisation.mp3",
+        "tts_text": "omen of dextral crystallisation",
+        "ssml_text": "<prosody rate='fast'>omen of dextral crystallisation</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of dextral erasure.mp3",
+        "tts_text": "omen of dextral erasure",
+        "ssml_text": "<prosody rate='fast'>omen of dextral erasure</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of dextral exaltation.mp3",
+        "tts_text": "omen of dextral exaltation",
+        "ssml_text": "<prosody rate='fast'>omen of dextral exaltation</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of dextral necromancy.mp3",
+        "tts_text": "omen of dextral necromancy",
+        "ssml_text": "<prosody rate='fast'>omen of dextral necromancy</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of gambling.mp3",
+        "tts_text": "omen of gambling",
+        "ssml_text": "<prosody rate='fast'>omen of gambling</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of greater exaltation.mp3",
+        "tts_text": "omen of greater exaltation",
+        "ssml_text": "<prosody rate='fast'>omen of greater exaltation</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of light.mp3",
+        "tts_text": "omen of light",
+        "ssml_text": "<prosody rate='fast'>omen of light</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of putrefaction.mp3",
+        "tts_text": "omen of putrefaction",
+        "ssml_text": "<prosody rate='fast'>omen of putrefaction</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of refreshment.mp3",
+        "tts_text": "omen of refreshment",
+        "ssml_text": "<prosody rate='fast'>omen of refreshment</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of reinforcements.mp3",
+        "tts_text": "omen of reinforcements",
+        "ssml_text": "<prosody rate='fast'>omen of reinforcements</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of resurgence.mp3",
+        "tts_text": "omen of resurgence",
+        "ssml_text": "<prosody rate='fast'>omen of resurgence</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of sanctification.mp3",
+        "tts_text": "omen of sanctification",
+        "ssml_text": "<prosody rate='fast'>omen of sanctification</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of secret compartments.mp3",
+        "tts_text": "omen of secret compartments",
+        "ssml_text": "<prosody rate='fast'>omen of secret compartments</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of sinistral annulment.mp3",
+        "tts_text": "omen of sinistral annulment",
+        "ssml_text": "<prosody rate='fast'>omen of sinistral annulment</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of sinistral crystallisation.mp3",
+        "tts_text": "omen of sinistral crystallisation",
+        "ssml_text": "<prosody rate='fast'>omen of sinistral crystallisation</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of sinistral erasure.mp3",
+        "tts_text": "omen of sinistral erasure",
+        "ssml_text": "<prosody rate='fast'>omen of sinistral erasure</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of sinistral exaltation.mp3",
+        "tts_text": "omen of sinistral exaltation",
+        "ssml_text": "<prosody rate='fast'>omen of sinistral exaltation</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of sinistral necromancy.mp3",
+        "tts_text": "omen of sinistral necromancy",
+        "ssml_text": "<prosody rate='fast'>omen of sinistral necromancy</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of the ancients.mp3",
+        "tts_text": "omen of the ancients",
+        "ssml_text": "<prosody rate='fast'>omen of the ancients</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of the blackblooded.mp3",
+        "tts_text": "omen of the blackblooded",
+        "ssml_text": "<prosody rate='fast'>omen of the blackblooded</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of the blessed.mp3",
+        "tts_text": "omen of the blessed",
+        "ssml_text": "<prosody rate='fast'>omen of the blessed</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of the hunt.mp3",
+        "tts_text": "omen of the hunt",
+        "ssml_text": "<prosody rate='fast'>omen of the hunt</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of the liege.mp3",
+        "tts_text": "omen of the liege",
+        "ssml_text": "<prosody rate='fast'>omen of the liege</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of the sovereign.mp3",
+        "tts_text": "omen of the sovereign",
+        "ssml_text": "<prosody rate='fast'>omen of the sovereign</prosody>"
+    },
+    {
+        "path": "currency/omens/omen of whittling.mp3",
+        "tts_text": "omen of whittling",
+        "ssml_text": "<prosody rate='fast'>omen of whittling</prosody>"
+    },
+    {
+        "path": "currency/vaal/ancient infuser.mp3",
+        "tts_text": "ancient infuser",
+        "ssml_text": "<prosody rate='fast'>ancient infuser</prosody>"
+    },
+    {
+        "path": "currency/vaal/architects orb.mp3",
+        "tts_text": "architects",
+        "ssml_text": ""
+    },
+    {
+        "path": "currency/vaal/core destabiliser.mp3",
+        "tts_text": "core destabiliser",
+        "ssml_text": "<prosody rate='fast'>core destabiliser</prosody>"
+    },
+    {
+        "path": "currency/vaal/crystallised corruption.mp3",
+        "tts_text": "crystallised corruption",
+        "ssml_text": "<prosody rate='fast'>crystallised corruption</prosody>"
+    },
+    {
+        "path": "currency/vaal/orb of extraction.mp3",
+        "tts_text": "extraction",
+        "ssml_text": ""
+    },
+    {
+        "path": "currency/vaal/vaal arcanists infuser.mp3",
+        "tts_text": "arcanists infuser",
+        "ssml_text": "<prosody rate='fast'>arcanists infuser</prosody>"
+    },
+    {
+        "path": "currency/vaal/vaal armourers infuser.mp3",
+        "tts_text": "armourers infuser",
+        "ssml_text": "<prosody rate='fast'>armourers infuser</prosody>"
+    },
+    {
+        "path": "currency/vaal/vaal blacksmiths infuser.mp3",
+        "tts_text": "blacksmiths infuser",
+        "ssml_text": "<prosody rate='fast'>blacksmiths infuser</prosody>"
+    },
+    {
+        "path": "currency/vaal/vaal catalysing infuser.mp3",
+        "tts_text": "catalysing infuser",
+        "ssml_text": "<prosody rate='fast'>catalysing infuser</prosody>"
+    },
+    {
+        "path": "currency/vaal/vaal cultivation orb.mp3",
+        "tts_text": "cultivation",
+        "ssml_text": ""
     },
     {
         "path": "currency/arcanists etcher.mp3",
@@ -1718,6 +2788,11 @@
         "path": "essences/essence of the abyss.mp3",
         "tts_text": "abyss essence",
         "ssml_text": "<prosody rate='fast'>abyss essence</prosody>"
+    },
+    {
+        "path": "essences/essence of the breach.mp3",
+        "tts_text": "breach essence",
+        "ssml_text": "<prosody rate='fast'>breach essence</prosody>"
     },
     {
         "path": "essences/essence of the body.mp3",
@@ -2120,11 +3195,6 @@
         "ssml_text": "<prosody rate='fast'>skill level 9</prosody>"
     },
     {
-        "path": "gems/uncut spirit gem level 1.mp3",
-        "tts_text": "spirit level 1",
-        "ssml_text": "<prosody rate='fast'>spirit level 1</prosody>"
-    },
-    {
         "path": "gems/uncut spirit gem level 10.mp3",
         "tts_text": "spirit level 10",
         "ssml_text": "<prosody rate='fast'>spirit level 10</prosody>"
@@ -2175,19 +3245,9 @@
         "ssml_text": "<prosody rate='fast'>spirit level 19</prosody>"
     },
     {
-        "path": "gems/uncut spirit gem level 2.mp3",
-        "tts_text": "spirit level 2",
-        "ssml_text": "<prosody rate='fast'>spirit level 2</prosody>"
-    },
-    {
         "path": "gems/uncut spirit gem level 20.mp3",
         "tts_text": "spirit level 20",
         "ssml_text": "<prosody rate='fast'>spirit level 20</prosody>"
-    },
-    {
-        "path": "gems/uncut spirit gem level 3.mp3",
-        "tts_text": "spirit level 3",
-        "ssml_text": "<prosody rate='fast'>spirit level 3</prosody>"
     },
     {
         "path": "gems/uncut spirit gem level 4.mp3",
@@ -2260,274 +3320,9 @@
         "ssml_text": "<prosody rate='fast'>instant mana flask</prosody>"
     },
     {
-        "path": "socketable/runes/adept rune.mp3",
-        "tts_text": "adept rune",
-        "ssml_text": "<prosody rate='fast'>adept rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/body rune.mp3",
-        "tts_text": "body rune",
-        "ssml_text": "<prosody rate='fast'>body rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/desert rune.mp3",
-        "tts_text": "desert rune",
-        "ssml_text": "<prosody rate='fast'>desert rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/glacial rune.mp3",
-        "tts_text": "glacial rune",
-        "ssml_text": "<prosody rate='fast'>glacial rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater adept rune.mp3",
-        "tts_text": "greater adept rune",
-        "ssml_text": "<prosody rate='fast'>greater adept rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater body rune.mp3",
-        "tts_text": "greater body rune",
-        "ssml_text": "<prosody rate='fast'>greater body rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater desert rune.mp3",
-        "tts_text": "greater desert rune",
-        "ssml_text": "<prosody rate='fast'>greater desert rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater glacial rune.mp3",
-        "tts_text": "greater glacial rune",
-        "ssml_text": "<prosody rate='fast'>greater glacial rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater inspiration rune.mp3",
-        "tts_text": "greater inspiration rune",
-        "ssml_text": "<prosody rate='fast'>greater inspiration rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater iron rune.mp3",
-        "tts_text": "greater iron rune",
-        "ssml_text": "<prosody rate='fast'>greater iron rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater mind rune.mp3",
-        "tts_text": "greater mind rune",
-        "ssml_text": "<prosody rate='fast'>greater mind rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater rebirth rune.mp3",
-        "tts_text": "greater rebirth rune",
-        "ssml_text": "<prosody rate='fast'>greater rebirth rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater resolve rune.mp3",
-        "tts_text": "greater resolve rune",
-        "ssml_text": "<prosody rate='fast'>greater resolve rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater robust rune.mp3",
-        "tts_text": "greater robust rune",
-        "ssml_text": "<prosody rate='fast'>greater robust rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater rune of alacrity.mp3",
-        "tts_text": "greater alacrity rune",
-        "ssml_text": "<prosody rate='fast'>greater alacrity rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater rune of leadership.mp3",
-        "tts_text": "greater leadership rune",
-        "ssml_text": "<prosody rate='fast'>greater leadership rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater rune of nobility.mp3",
-        "tts_text": "greater nobility rune",
-        "ssml_text": "<prosody rate='fast'>greater nobility rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater rune of tithing.mp3",
-        "tts_text": "greater tithing rune",
-        "ssml_text": "<prosody rate='fast'>greater tithing rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater stone rune.mp3",
-        "tts_text": "greater stone rune",
-        "ssml_text": "<prosody rate='fast'>greater stone rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater storm rune.mp3",
-        "tts_text": "greater storm rune",
-        "ssml_text": "<prosody rate='fast'>greater storm rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/greater vision rune.mp3",
-        "tts_text": "greater vision rune",
-        "ssml_text": "<prosody rate='fast'>greater vision rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/inspiration rune.mp3",
-        "tts_text": "inspiration rune",
-        "ssml_text": "<prosody rate='fast'>inspiration rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/iron rune.mp3",
-        "tts_text": "iron rune",
-        "ssml_text": "<prosody rate='fast'>iron rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser adept rune.mp3",
-        "tts_text": "lesser adept rune",
-        "ssml_text": "<prosody rate='fast'>lesser adept rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser body rune.mp3",
-        "tts_text": "lesser body rune",
-        "ssml_text": "<prosody rate='fast'>lesser body rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser desert rune.mp3",
-        "tts_text": "lesser desert rune",
-        "ssml_text": "<prosody rate='fast'>lesser desert rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser glacial rune.mp3",
-        "tts_text": "lesser glacial rune",
-        "ssml_text": "<prosody rate='fast'>lesser glacial rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser inspiration rune.mp3",
-        "tts_text": "lesser inspiration rune",
-        "ssml_text": "<prosody rate='fast'>lesser inspiration rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser iron rune.mp3",
-        "tts_text": "lesser iron rune",
-        "ssml_text": "<prosody rate='fast'>lesser iron rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser mind rune.mp3",
-        "tts_text": "lesser mind rune",
-        "ssml_text": "<prosody rate='fast'>lesser mind rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser rebirth rune.mp3",
-        "tts_text": "lesser rebirth rune",
-        "ssml_text": "<prosody rate='fast'>lesser rebirth rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser resolve rune.mp3",
-        "tts_text": "lesser resolve rune",
-        "ssml_text": "<prosody rate='fast'>lesser resolve rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser robust rune.mp3",
-        "tts_text": "lesser robust rune",
-        "ssml_text": "<prosody rate='fast'>lesser robust rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser stone rune.mp3",
-        "tts_text": "lesser stone rune",
-        "ssml_text": "<prosody rate='fast'>lesser stone rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser storm rune.mp3",
-        "tts_text": "lesser storm rune",
-        "ssml_text": "<prosody rate='fast'>lesser storm rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/lesser vision rune.mp3",
-        "tts_text": "lesser vision rune",
-        "ssml_text": "<prosody rate='fast'>lesser vision rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/mind rune.mp3",
-        "tts_text": "mind rune",
-        "ssml_text": "<prosody rate='fast'>mind rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/rebirth rune.mp3",
-        "tts_text": "rebirth rune",
-        "ssml_text": "<prosody rate='fast'>rebirth rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/resolve rune.mp3",
-        "tts_text": "resolve rune",
-        "ssml_text": "<prosody rate='fast'>resolve rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/robust rune.mp3",
-        "tts_text": "robust rune",
-        "ssml_text": "<prosody rate='fast'>robust rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/stone rune.mp3",
-        "tts_text": "stone rune",
-        "ssml_text": "<prosody rate='fast'>stone rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/storm rune.mp3",
-        "tts_text": "storm rune",
-        "ssml_text": "<prosody rate='fast'>storm rune</prosody>"
-    },
-    {
-        "path": "socketable/runes/vision rune.mp3",
-        "tts_text": "vision rune",
-        "ssml_text": "<prosody rate='fast'>vision rune</prosody>"
-    },
-    {
-        "path": "socketable/talismans/bear talisman.mp3",
-        "tts_text": "bear talisman",
-        "ssml_text": "<prosody rate='fast'>bear talisman</prosody>"
-    },
-    {
-        "path": "socketable/talismans/boar talisman.mp3",
-        "tts_text": "boar talisman",
-        "ssml_text": "<prosody rate='fast'>boar talisman</prosody>"
-    },
-    {
-        "path": "socketable/talismans/cat talisman.mp3",
-        "tts_text": "cat talisman",
-        "ssml_text": "<prosody rate='fast'>cat talisman</prosody>"
-    },
-    {
-        "path": "socketable/talismans/fox talisman.mp3",
-        "tts_text": "fox talisman",
-        "ssml_text": "<prosody rate='fast'>fox talisman</prosody>"
-    },
-    {
-        "path": "socketable/talismans/owl talisman.mp3",
-        "tts_text": "owl talisman",
-        "ssml_text": "<prosody rate='fast'>owl talisman</prosody>"
-    },
-    {
-        "path": "socketable/talismans/ox talisman.mp3",
-        "tts_text": "ox talisman",
-        "ssml_text": "<prosody rate='fast'>ox talisman</prosody>"
-    },
-    {
-        "path": "socketable/talismans/primate talisman.mp3",
-        "tts_text": "primate talisman",
-        "ssml_text": "<prosody rate='fast'>primate talisman</prosody>"
-    },
-    {
-        "path": "socketable/talismans/rabbit talisman.mp3",
-        "tts_text": "rabbit talisman",
-        "ssml_text": "<prosody rate='fast'>rabbit talisman</prosody>"
-    },
-    {
-        "path": "socketable/talismans/serpent talisman.mp3",
-        "tts_text": "serpent talisman",
-        "ssml_text": "<prosody rate='fast'>serpent talisman</prosody>"
-    },
-    {
-        "path": "socketable/talismans/stag talisman.mp3",
-        "tts_text": "stag talisman",
-        "ssml_text": "<prosody rate='fast'>stag talisman</prosody>"
-    },
-    {
-        "path": "socketable/talismans/wolf talisman.mp3",
-        "tts_text": "wolf talisman",
-        "ssml_text": "<prosody rate='fast'>wolf talisman</prosody>"
+        "path": "incubators/vaal siphoner.mp3",
+        "tts_text": "vaal siphoner",
+        "ssml_text": "<prosody rate='fast'>vaal siphoner</prosody>"
     },
     {
         "path": "unique.mp3",
