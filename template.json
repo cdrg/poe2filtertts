@@ -215,11 +215,6 @@
         "ssml_text": "<prosody rate='fast'>greater storm rune</prosody>"
     },
     {
-        "path": "augments/runes/greater vision rune.mp3",
-        "tts_text": "greater vision rune",
-        "ssml_text": "<prosody rate='fast'>greater vision rune</prosody>"
-    },
-    {
         "path": "augments/runes/greater ward rune.mp3",
         "tts_text": "greater ward rune",
         "ssml_text": "<prosody rate='fast'>greater ward rune</prosody>"
@@ -300,11 +295,6 @@
         "ssml_text": "<prosody rate='fast'>lesser storm rune</prosody>"
     },
     {
-        "path": "augments/runes/lesser vision rune.mp3",
-        "tts_text": "lesser vision rune",
-        "ssml_text": "<prosody rate='fast'>lesser vision rune</prosody>"
-    },
-    {
         "path": "augments/runes/lesser ward rune.mp3",
         "tts_text": "lesser ward rune",
         "ssml_text": "<prosody rate='fast'>lesser ward rune</prosody>"
@@ -340,11 +330,6 @@
         "ssml_text": "<prosody rate='fast'>storm rune</prosody>"
     },
     {
-        "path": "augments/runes/vision rune.mp3",
-        "tts_text": "vision rune",
-        "ssml_text": "<prosody rate='fast'>vision rune</prosody>"
-    },
-    {
         "path": "augments/runes/ward rune.mp3",
         "tts_text": "ward rune",
         "ssml_text": "<prosody rate='fast'>ward rune</prosody>"
@@ -368,16 +353,6 @@
         "path": "augments/soul cores/soul core of citaqualotl.mp3",
         "tts_text": "soul core of citaqualotl",
         "ssml_text": "<prosody rate='fast'>soul core of citaqualotl</prosody>"
-    },
-    {
-        "path": "augments/soul cores/soul core of citaqualotl.mp3",
-        "tts_text": "soul core of citaqualotl",
-        "ssml_text": "<prosody rate='fast'>soul core of citaqualotl</prosody>"
-    },
-    {
-        "path": "augments/soul cores/soul core of jiquani.mp3",
-        "tts_text": "soul core of jiquani",
-        "ssml_text": "<prosody rate='fast'>soul core of jiquani</prosody>"
     },
     {
         "path": "augments/soul cores/soul core of jiquani.mp3",
@@ -420,6 +395,11 @@
         "ssml_text": "<prosody rate='fast'>soul core of tzamoto</prosody>"
     },
     {
+        "path": "augments/soul cores/soul core of vizoma.mp3",
+        "tts_text": "soul core of vizoma",
+        "ssml_text": "<prosody rate='fast'>soul core of vizoma</prosody>"
+    },
+    {
         "path": "augments/soul cores/soul core of xopec.mp3",
         "tts_text": "soul core of xopec",
         "ssml_text": "<prosody rate='fast'>soul core of xopec</prosody>"
@@ -435,11 +415,6 @@
         "ssml_text": "<prosody rate='fast'>soul core of zantipi</prosody>"
     },
     {
-        "path": "basetypes/1h maces/bandit mace.mp3",
-        "tts_text": "bandit mace",
-        "ssml_text": "<prosody rate='fast'>bandit mace</prosody>"
-    },
-    {
         "path": "basetypes/1h maces/brigand mace.mp3",
         "tts_text": "brigand mace",
         "ssml_text": "<prosody rate='fast'>brigand mace</prosody>"
@@ -450,14 +425,19 @@
         "ssml_text": "<prosody rate='fast'>construct hammer</prosody>"
     },
     {
+        "path": "basetypes/1h maces/execratus hammer.mp3",
+        "tts_text": "execratus hammer",
+        "ssml_text": "<prosody rate='fast'>execratus hammer</prosody>"
+    },
+    {
         "path": "basetypes/1h maces/jade club.mp3",
         "tts_text": "jade club",
         "ssml_text": "<prosody rate='fast'>jade club</prosody>"
     },
     {
-        "path": "basetypes/1h maces/marching mace.mp3",
-        "tts_text": "marching mace",
-        "ssml_text": "<prosody rate='fast'>marching mace</prosody>"
+        "path": "basetypes/1h maces/lumen mace.mp3",
+        "tts_text": "lumen mace",
+        "ssml_text": "<prosody rate='fast'>lumen mace</prosody>"
     },
     {
         "path": "basetypes/1h maces/morning star.mp3",
@@ -485,9 +465,9 @@
         "ssml_text": "<prosody rate='fast'>spiked club</prosody>"
     },
     {
-        "path": "basetypes/1h maces/structured hammer.mp3",
-        "tts_text": "structured hammer",
-        "ssml_text": "<prosody rate='fast'>structured hammer</prosody>"
+        "path": "basetypes/1h maces/torment club.mp3",
+        "tts_text": "torment club",
+        "ssml_text": "<prosody rate='fast'>torment club</prosody>"
     },
     {
         "path": "basetypes/1h maces/warpick.mp3",
@@ -500,6 +480,126 @@
         "ssml_text": "<prosody rate='fast'>wooden club</prosody>"
     },
     {
+        "path": "basetypes/1h swords/broadsword.mp3",
+        "tts_text": "broadsword",
+        "ssml_text": "<prosody rate='fast'>broadsword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/charred shortsword.mp3",
+        "tts_text": "charred shortsword",
+        "ssml_text": "<prosody rate='fast'>charred shortsword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/commander sword.mp3",
+        "tts_text": "commander sword",
+        "ssml_text": "<prosody rate='fast'>commander sword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/cutlass.mp3",
+        "tts_text": "cutlass",
+        "ssml_text": "<prosody rate='fast'>cutlass</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/dark blade.mp3",
+        "tts_text": "dark blade",
+        "ssml_text": "<prosody rate='fast'>dark blade</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/falchion.mp3",
+        "tts_text": "falchion",
+        "ssml_text": "<prosody rate='fast'>falchion</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/gothic sword.mp3",
+        "tts_text": "gothic sword",
+        "ssml_text": "<prosody rate='fast'>gothic sword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/imperial sword.mp3",
+        "tts_text": "imperial sword",
+        "ssml_text": "<prosody rate='fast'>imperial sword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/kalguuran shortsword.mp3",
+        "tts_text": "kalguuran shortsword",
+        "ssml_text": "<prosody rate='fast'>kalguuran shortsword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/kopis.mp3",
+        "tts_text": "kopis",
+        "ssml_text": "<prosody rate='fast'>kopis</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/machete.mp3",
+        "tts_text": "machete",
+        "ssml_text": "<prosody rate='fast'>machete</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/messer.mp3",
+        "tts_text": "messer",
+        "ssml_text": "<prosody rate='fast'>messer</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/molten shortsword.mp3",
+        "tts_text": "molten shortsword",
+        "ssml_text": "<prosody rate='fast'>molten shortsword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/mortuary sword.mp3",
+        "tts_text": "mortuary sword",
+        "ssml_text": "<prosody rate='fast'>mortuary sword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/runic shortsword.mp3",
+        "tts_text": "runic shortsword",
+        "ssml_text": "<prosody rate='fast'>runic shortsword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/sabre.mp3",
+        "tts_text": "sabre",
+        "ssml_text": "<prosody rate='fast'>sabre</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/sanctuary sword.mp3",
+        "tts_text": "sanctuary sword",
+        "ssml_text": "<prosody rate='fast'>sanctuary sword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/scimitar.mp3",
+        "tts_text": "scimitar",
+        "ssml_text": "<prosody rate='fast'>scimitar</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/shortsword.mp3",
+        "tts_text": "shortsword",
+        "ssml_text": "<prosody rate='fast'>shortsword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/sickle sword.mp3",
+        "tts_text": "sickle sword",
+        "ssml_text": "<prosody rate='fast'>sickle sword</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/slaughter blade.mp3",
+        "tts_text": "slaughter blade",
+        "ssml_text": "<prosody rate='fast'>slaughter blade</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/temporal blade.mp3",
+        "tts_text": "temporal blade",
+        "ssml_text": "<prosody rate='fast'>temporal blade</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/treasured blade.mp3",
+        "tts_text": "treasured blade",
+        "ssml_text": "<prosody rate='fast'>treasured blade</prosody>"
+    },
+    {
+        "path": "basetypes/1h swords/vampiric sword.mp3",
+        "tts_text": "vampiric sword",
+        "ssml_text": "<prosody rate='fast'>vampiric sword</prosody>"
+    },
+    {
         "path": "basetypes/2h maces/crumbling maul.mp3",
         "tts_text": "crumbling maul",
         "ssml_text": "<prosody rate='fast'>crumbling maul</prosody>"
@@ -508,11 +608,6 @@
         "path": "basetypes/2h maces/cultist greathammer.mp3",
         "tts_text": "cultist great hammer",
         "ssml_text": "<prosody rate='fast'>cultist greathammer</prosody>"
-    },
-    {
-        "path": "basetypes/2h maces/disintegrating maul.mp3",
-        "tts_text": "disintegrating maul",
-        "ssml_text": "<prosody rate='fast'>disintegrating maul</prosody>"
     },
     {
         "path": "basetypes/2h maces/felled greatclub.mp3",
@@ -525,9 +620,14 @@
         "ssml_text": "<prosody rate='fast'>forge maul</prosody>"
     },
     {
-        "path": "basetypes/2h maces/heavy greathammer.mp3",
-        "tts_text": "heavy great hammer",
-        "ssml_text": "<prosody rate='fast'>heavy greathammer</prosody>"
+        "path": "basetypes/2h maces/giant maul.mp3",
+        "tts_text": "giant maul",
+        "ssml_text": "<prosody rate='fast'>giant maul</prosody>"
+    },
+    {
+        "path": "basetypes/2h maces/greatmace.mp3",
+        "tts_text": "greatmace",
+        "ssml_text": "<prosody rate='fast'>greatmace</prosody>"
     },
     {
         "path": "basetypes/2h maces/leaden greathammer.mp3",
@@ -545,9 +645,9 @@
         "ssml_text": "<prosody rate='fast'>pointed maul</prosody>"
     },
     {
-        "path": "basetypes/2h maces/solemn maul.mp3",
-        "tts_text": "solemn maul",
-        "ssml_text": "<prosody rate='fast'>solemn maul</prosody>"
+        "path": "basetypes/2h maces/precise greathammer.mp3",
+        "tts_text": "precise great hammer",
+        "ssml_text": "<prosody rate='fast'>precise greathammer</prosody>"
     },
     {
         "path": "basetypes/2h maces/studded greatclub.mp3",
@@ -563,6 +663,146 @@
         "path": "basetypes/2h maces/totemic greatclub.mp3",
         "tts_text": "totemic greatclub",
         "ssml_text": "<prosody rate='fast'>totemic greatclub</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/ancestral sword.mp3",
+        "tts_text": "ancestral sword",
+        "ssml_text": "<prosody rate='fast'>ancestral sword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/arced blade.mp3",
+        "tts_text": "arced blade",
+        "ssml_text": "<prosody rate='fast'>arced blade</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/arming longsword.mp3",
+        "tts_text": "arming longsword",
+        "ssml_text": "<prosody rate='fast'>arming longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/balanced longsword.mp3",
+        "tts_text": "balanced longsword",
+        "ssml_text": "<prosody rate='fast'>balanced longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/bastard sword.mp3",
+        "tts_text": "bastard sword",
+        "ssml_text": "<prosody rate='fast'>bastard sword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/chieftain sword.mp3",
+        "tts_text": "chieftain sword",
+        "ssml_text": "<prosody rate='fast'>chieftain sword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/claymore.mp3",
+        "tts_text": "claymore",
+        "ssml_text": "<prosody rate='fast'>claymore</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/corroded longsword.mp3",
+        "tts_text": "corroded longsword",
+        "ssml_text": "<prosody rate='fast'>corroded longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/covetous blade.mp3",
+        "tts_text": "covetous blade",
+        "ssml_text": "<prosody rate='fast'>covetous blade</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/cursed blade.mp3",
+        "tts_text": "cursed blade",
+        "ssml_text": "<prosody rate='fast'>cursed blade</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/dread longsword.mp3",
+        "tts_text": "dread longsword",
+        "ssml_text": "<prosody rate='fast'>dread longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/flamberge.mp3",
+        "tts_text": "flamberge",
+        "ssml_text": "<prosody rate='fast'>flamberge</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/flourished longsword.mp3",
+        "tts_text": "flourished longsword",
+        "ssml_text": "<prosody rate='fast'>flourished longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/greatsword.mp3",
+        "tts_text": "greatsword",
+        "ssml_text": "<prosody rate='fast'>greatsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/holy longsword.mp3",
+        "tts_text": "holy longsword",
+        "ssml_text": "<prosody rate='fast'>holy longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/hungering longsword.mp3",
+        "tts_text": "hungering longsword",
+        "ssml_text": "<prosody rate='fast'>hungering longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/khanda.mp3",
+        "tts_text": "khanda",
+        "ssml_text": "<prosody rate='fast'>khanda</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/lithe blade.mp3",
+        "tts_text": "lithe blade",
+        "ssml_text": "<prosody rate='fast'>lithe blade</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/montante.mp3",
+        "tts_text": "montante",
+        "ssml_text": "<prosody rate='fast'>montante</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/ornate longsword.mp3",
+        "tts_text": "ornate longsword",
+        "ssml_text": "<prosody rate='fast'>ornate longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/primordial blade.mp3",
+        "tts_text": "primordial blade",
+        "ssml_text": "<prosody rate='fast'>primordial blade</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/regalia longsword.mp3",
+        "tts_text": "regalia longsword",
+        "ssml_text": "<prosody rate='fast'>regalia longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/rippled longsword.mp3",
+        "tts_text": "rippled longsword",
+        "ssml_text": "<prosody rate='fast'>rippled longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/ritual sword.mp3",
+        "tts_text": "ritual sword",
+        "ssml_text": "<prosody rate='fast'>ritual sword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/saw blade.mp3",
+        "tts_text": "saw blade",
+        "ssml_text": "<prosody rate='fast'>saw blade</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/twilight longsword.mp3",
+        "tts_text": "twilight longsword",
+        "ssml_text": "<prosody rate='fast'>twilight longsword</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/tyrant blade.mp3",
+        "tts_text": "tyrant blade",
+        "ssml_text": "<prosody rate='fast'>tyrant blade</prosody>"
+    },
+    {
+        "path": "basetypes/2h swords/vampiric longsword.mp3",
+        "tts_text": "vampiric longsword",
+        "ssml_text": "<prosody rate='fast'>vampiric longsword</prosody>"
     },
     {
         "path": "basetypes/amulets/amber amulet.mp3",
@@ -610,6 +850,11 @@
         "ssml_text": "<prosody rate='fast'>pearlescent amulet</prosody>"
     },
     {
+        "path": "basetypes/amulets/scarlet pendant.mp3",
+        "tts_text": "scarlet pendant",
+        "ssml_text": "<prosody rate='fast'>scarlet pendant</prosody>"
+    },
+    {
         "path": "basetypes/amulets/solar amulet.mp3",
         "tts_text": "solar amulet",
         "ssml_text": "<prosody rate='fast'>solar amulet</prosody>"
@@ -638,6 +883,11 @@
         "path": "basetypes/belts/linen belt.mp3",
         "tts_text": "linen belt",
         "ssml_text": "<prosody rate='fast'>linen belt</prosody>"
+    },
+    {
+        "path": "basetypes/belts/loaded belt.mp3",
+        "tts_text": "loaded belt",
+        "ssml_text": "<prosody rate='fast'>loaded belt</prosody>"
     },
     {
         "path": "basetypes/belts/long belt.mp3",
@@ -675,14 +925,14 @@
         "ssml_text": "<prosody rate='fast'>wide belt</prosody>"
     },
     {
-        "path": "basetypes/bows/adherent bow.mp3",
-        "tts_text": "adherent boe",
-        "ssml_text": "<prosody rate='fast'>adherent bow</prosody>"
-    },
-    {
         "path": "basetypes/bows/artillery bow.mp3",
         "tts_text": "artillery boe",
         "ssml_text": "<prosody rate='fast'>artillery bow</prosody>"
+    },
+    {
+        "path": "basetypes/bows/chieftain bow.mp3",
+        "tts_text": "chieftain bow",
+        "ssml_text": "<prosody rate='fast'>chieftain bow</prosody>"
     },
     {
         "path": "basetypes/bows/composite bow.mp3",
@@ -700,14 +950,24 @@
         "ssml_text": "<prosody rate='fast'>cultist bow</prosody>"
     },
     {
+        "path": "basetypes/bows/double limb bow.mp3",
+        "tts_text": "double limb bow",
+        "ssml_text": "<prosody rate='fast'>double limb bow</prosody>"
+    },
+    {
         "path": "basetypes/bows/dualstring bow.mp3",
         "tts_text": "dualstring boe",
         "ssml_text": "<prosody rate='fast'>dualstring bow</prosody>"
     },
     {
-        "path": "basetypes/bows/militant bow.mp3",
-        "tts_text": "militant boe",
-        "ssml_text": "<prosody rate='fast'>militant bow</prosody>"
+        "path": "basetypes/bows/greatbow.mp3",
+        "tts_text": "greatbow",
+        "ssml_text": "<prosody rate='fast'>greatbow</prosody>"
+    },
+    {
+        "path": "basetypes/bows/heavy bow.mp3",
+        "tts_text": "heavy bow",
+        "ssml_text": "<prosody rate='fast'>heavy bow</prosody>"
     },
     {
         "path": "basetypes/bows/recurve bow.mp3",
@@ -725,9 +985,9 @@
         "ssml_text": "<prosody rate='fast'>tribal bow</prosody>"
     },
     {
-        "path": "basetypes/bows/twin bow.mp3",
-        "tts_text": "twin boe",
-        "ssml_text": "<prosody rate='fast'>twin bow</prosody>"
+        "path": "basetypes/bows/warbow.mp3",
+        "tts_text": "warbow",
+        "ssml_text": "<prosody rate='fast'>warbow</prosody>"
     },
     {
         "path": "basetypes/bows/warden bow.mp3",
@@ -795,6 +1055,11 @@
         "ssml_text": "<prosody rate='fast'>topaz charm</prosody>"
     },
     {
+        "path": "basetypes/coins/prosperos coin.mp3",
+        "tts_text": "prospero's coin",
+        "ssml_text": "<prosody rate='fast'>prospero's coin</prosody>"
+    },
+    {
         "path": "basetypes/crossbows/alloy crossbow.mp3",
         "tts_text": "alloy crossbow",
         "ssml_text": "<prosody rate='fast'>alloy crossbow</prosody>"
@@ -805,19 +1070,14 @@
         "ssml_text": "<prosody rate='fast'>blackfire crossbow</prosody>"
     },
     {
-        "path": "basetypes/crossbows/bleak crossbow.mp3",
-        "tts_text": "bleak crossbow",
-        "ssml_text": "<prosody rate='fast'>bleak crossbow</prosody>"
-    },
-    {
         "path": "basetypes/crossbows/bombard crossbow.mp3",
         "tts_text": "bombard crossbow",
         "ssml_text": "<prosody rate='fast'>bombard crossbow</prosody>"
     },
     {
-        "path": "basetypes/crossbows/cannonade crossbow.mp3",
-        "tts_text": "cannonade crossbow",
-        "ssml_text": "<prosody rate='fast'>cannonade crossbow</prosody>"
+        "path": "basetypes/crossbows/conscripted instrument.mp3",
+        "tts_text": "conscripted instrument",
+        "ssml_text": "<prosody rate='fast'>conscripted instrument</prosody>"
     },
     {
         "path": "basetypes/crossbows/construct crossbow.mp3",
@@ -825,9 +1085,39 @@
         "ssml_text": "<prosody rate='fast'>construct crossbow</prosody>"
     },
     {
+        "path": "basetypes/crossbows/cumbrous crossbow.mp3",
+        "tts_text": "cumbrous crossbow",
+        "ssml_text": "<prosody rate='fast'>cumbrous crossbow</prosody>"
+    },
+    {
+        "path": "basetypes/crossbows/dedalian crossbow.mp3",
+        "tts_text": "dedalian crossbow",
+        "ssml_text": "<prosody rate='fast'>dedalian crossbow</prosody>"
+    },
+    {
         "path": "basetypes/crossbows/dyad crossbow.mp3",
         "tts_text": "dyad crossbow",
         "ssml_text": "<prosody rate='fast'>dyad crossbow</prosody>"
+    },
+    {
+        "path": "basetypes/crossbows/esoteric crossbow.mp3",
+        "tts_text": "esoteric crossbow",
+        "ssml_text": "<prosody rate='fast'>esoteric crossbow</prosody>"
+    },
+    {
+        "path": "basetypes/crossbows/extravagant crossbow.mp3",
+        "tts_text": "extravagant crossbow",
+        "ssml_text": "<prosody rate='fast'>extravagant crossbow</prosody>"
+    },
+    {
+        "path": "basetypes/crossbows/infernal crossbow.mp3",
+        "tts_text": "infernal crossbow",
+        "ssml_text": "<prosody rate='fast'>infernal crossbow</prosody>"
+    },
+    {
+        "path": "basetypes/crossbows/intricate crossbow.mp3",
+        "tts_text": "intricate crossbow",
+        "ssml_text": "<prosody rate='fast'>intricate crossbow</prosody>"
     },
     {
         "path": "basetypes/crossbows/makeshift crossbow.mp3",
@@ -855,29 +1145,144 @@
         "ssml_text": "<prosody rate='fast'>tense crossbow</prosody>"
     },
     {
-        "path": "basetypes/crossbows/twin crossbow.mp3",
-        "tts_text": "twin crossbow",
-        "ssml_text": "<prosody rate='fast'>twin crossbow</prosody>"
-    },
-    {
         "path": "basetypes/crossbows/varnished crossbow.mp3",
         "tts_text": "varnished crossbow",
         "ssml_text": "<prosody rate='fast'>varnished crossbow</prosody>"
     },
     {
+        "path": "basetypes/daggers/bloodletting dagger.mp3",
+        "tts_text": "bloodletting dagger",
+        "ssml_text": "<prosody rate='fast'>bloodletting dagger</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/charged dirk.mp3",
+        "tts_text": "charged dirk",
+        "ssml_text": "<prosody rate='fast'>charged dirk</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/cinquedea.mp3",
+        "tts_text": "cinquedea",
+        "ssml_text": "<prosody rate='fast'>cinquedea</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/crescent dagger.mp3",
+        "tts_text": "crescent dagger",
+        "ssml_text": "<prosody rate='fast'>crescent dagger</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/crone knife.mp3",
+        "tts_text": "crone knife",
+        "ssml_text": "<prosody rate='fast'>crone knife</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/engraved knife.mp3",
+        "tts_text": "engraved knife",
+        "ssml_text": "<prosody rate='fast'>engraved knife</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/glass shank.mp3",
+        "tts_text": "glass shank",
+        "ssml_text": "<prosody rate='fast'>glass shank</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/hexed blade.mp3",
+        "tts_text": "hexed blade",
+        "ssml_text": "<prosody rate='fast'>hexed blade</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/honed dagger.mp3",
+        "tts_text": "honed dagger",
+        "ssml_text": "<prosody rate='fast'>honed dagger</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/mail breaker.mp3",
+        "tts_text": "mail breaker",
+        "ssml_text": "<prosody rate='fast'>mail breaker</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/midnight dirk.mp3",
+        "tts_text": "midnight dirk",
+        "ssml_text": "<prosody rate='fast'>midnight dirk</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/moon dagger.mp3",
+        "tts_text": "moon dagger",
+        "ssml_text": "<prosody rate='fast'>moon dagger</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/obsidian dagger.mp3",
+        "tts_text": "obsidian dagger",
+        "ssml_text": "<prosody rate='fast'>obsidian dagger</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/ornate knife.mp3",
+        "tts_text": "ornate knife",
+        "ssml_text": "<prosody rate='fast'>ornate knife</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/parrying dagger.mp3",
+        "tts_text": "parrying dagger",
+        "ssml_text": "<prosody rate='fast'>parrying dagger</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/phantom kris.mp3",
+        "tts_text": "phantom kris",
+        "ssml_text": "<prosody rate='fast'>phantom kris</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/plate piercer.mp3",
+        "tts_text": "plate piercer",
+        "ssml_text": "<prosody rate='fast'>plate piercer</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/ritual dagger.mp3",
+        "tts_text": "ritual dagger",
+        "ssml_text": "<prosody rate='fast'>ritual dagger</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/simple dagger.mp3",
+        "tts_text": "simple dagger",
+        "ssml_text": "<prosody rate='fast'>simple dagger</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/skinning knife.mp3",
+        "tts_text": "skinning knife",
+        "ssml_text": "<prosody rate='fast'>skinning knife</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/spectral kris.mp3",
+        "tts_text": "spectral kris",
+        "ssml_text": "<prosody rate='fast'>spectral kris</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/storm dagger.mp3",
+        "tts_text": "storm dagger",
+        "ssml_text": "<prosody rate='fast'>storm dagger</prosody>"
+    },
+    {
+        "path": "basetypes/daggers/winged dagger.mp3",
+        "tts_text": "winged dagger",
+        "ssml_text": "<prosody rate='fast'>winged dagger</prosody>"
+    },
+    {
         "path": "basetypes/djinn barya 1 floor.mp3",
-        "tts_text": "djinn barya 1 floor",
-        "ssml_text": "<prosody rate='fast'>djinn barya 1 floor</prosody>"
+        "tts_text": "barya 1 floor",
+        "ssml_text": "<prosody rate='fast'>barya 1 floor</prosody>"
     },
     {
         "path": "basetypes/djinn barya 2 floors.mp3",
-        "tts_text": "djinn barya 2 floors",
-        "ssml_text": "<prosody rate='fast'>djinn barya 2 floors</prosody>"
+        "tts_text": "barya 2 floors",
+        "ssml_text": "<prosody rate='fast'>barya 2 floors</prosody>"
     },
     {
         "path": "basetypes/djinn barya 3 floors.mp3",
-        "tts_text": "djinn barya 3 floors",
-        "ssml_text": "<prosody rate='fast'>djinn barya 3 floors</prosody>"
+        "tts_text": "barya 3 floors",
+        "ssml_text": "<prosody rate='fast'>barya 3 floors</prosody>"
+    },
+    {
+        "path": "basetypes/flasks/anemic flask.mp3",
+        "tts_text": "anemic flask",
+        "ssml_text": "<prosody rate='fast'>anemic flask</prosody>"
     },
     {
         "path": "basetypes/flasks/colossal life flask.mp3",
@@ -966,13 +1371,13 @@
     },
     {
         "path": "basetypes/inscribed ultimatum 4 trials.mp3",
-        "tts_text": "inscribed ultimatum 4 trials",
-        "ssml_text": "<prosody rate='fast'>inscribed ultimatum 4 trials</prosody>"
+        "tts_text": "ultimatum 4 trials",
+        "ssml_text": "<prosody rate='fast'>ultimatum 4 trials</prosody>"
     },
     {
         "path": "basetypes/inscribed ultimatum 7 trials.mp3",
-        "tts_text": "inscribed ultimatum 7 trials",
-        "ssml_text": "<prosody rate='fast'>inscribed ultimatum 7 trials</prosody>"
+        "tts_text": "ultimatum 7 trials",
+        "ssml_text": "<prosody rate='fast'>ultimatum 7 trials</prosody>"
     },
     {
         "path": "basetypes/jewels/emerald jewel.mp3",
@@ -1005,14 +1410,19 @@
         "ssml_text": "<prosody rate='fast'>time lost sapphire</prosody>"
     },
     {
+        "path": "basetypes/quarterstaves/aeonic quarterstaff.mp3",
+        "tts_text": "aeonic quarterstaff",
+        "ssml_text": "<prosody rate='fast'>aeonic quarterstaff</prosody>"
+    },
+    {
+        "path": "basetypes/quarterstaves/anima quarterstaff.mp3",
+        "tts_text": "anima quarterstaff",
+        "ssml_text": "<prosody rate='fast'>anima quarterstaff</prosody>"
+    },
+    {
         "path": "basetypes/quarterstaves/barrier quarterstaff.mp3",
         "tts_text": "barrier quarterstaff",
         "ssml_text": "<prosody rate='fast'>barrier quarterstaff</prosody>"
-    },
-    {
-        "path": "basetypes/quarterstaves/bladed quarterstaff.mp3",
-        "tts_text": "bladed quarterstaff",
-        "ssml_text": "<prosody rate='fast'>bladed quarterstaff</prosody>"
     },
     {
         "path": "basetypes/quarterstaves/crackling quarterstaff.mp3",
@@ -1030,9 +1440,9 @@
         "ssml_text": "<prosody rate='fast'>gothic quarterstaff</prosody>"
     },
     {
-        "path": "basetypes/quarterstaves/guardian quarterstaff.mp3",
-        "tts_text": "guardian quarterstaff",
-        "ssml_text": "<prosody rate='fast'>guardian quarterstaff</prosody>"
+        "path": "basetypes/quarterstaves/graceful quarterstaff.mp3",
+        "tts_text": "graceful quarterstaff",
+        "ssml_text": "<prosody rate='fast'>graceful quarterstaff</prosody>"
     },
     {
         "path": "basetypes/quarterstaves/hefty quarterstaff.mp3",
@@ -1043,6 +1453,11 @@
         "path": "basetypes/quarterstaves/long quarterstaff.mp3",
         "tts_text": "long quarterstaff",
         "ssml_text": "<prosody rate='fast'>long quarterstaff</prosody>"
+    },
+    {
+        "path": "basetypes/quarterstaves/pious quarterstaff.mp3",
+        "tts_text": "pious quarterstaff",
+        "ssml_text": "<prosody rate='fast'>pious quarterstaff</prosody>"
     },
     {
         "path": "basetypes/quarterstaves/slicing quarterstaff.mp3",
@@ -1058,11 +1473,6 @@
         "path": "basetypes/quarterstaves/steelpoint quarterstaff.mp3",
         "tts_text": "steelpoint quarterstaff",
         "ssml_text": "<prosody rate='fast'>steelpoint quarterstaff</prosody>"
-    },
-    {
-        "path": "basetypes/quarterstaves/waxing quarterstaff.mp3",
-        "tts_text": "waxing quarterstaff",
-        "ssml_text": "<prosody rate='fast'>waxing quarterstaff</prosody>"
     },
     {
         "path": "basetypes/quarterstaves/wrapped quarterstaff.mp3",
@@ -1185,6 +1595,16 @@
         "ssml_text": "<prosody rate='fast'>unset ring</prosody>"
     },
     {
+        "path": "basetypes/sceptres/chronal sceptre.mp3",
+        "tts_text": "chronal sceptre",
+        "ssml_text": "<prosody rate='fast'>chronal sceptre</prosody>"
+    },
+    {
+        "path": "basetypes/sceptres/clasped sceptre.mp3",
+        "tts_text": "clasped sceptre",
+        "ssml_text": "<prosody rate='fast'>clasped sceptre</prosody>"
+    },
+    {
         "path": "basetypes/sceptres/omen sceptre.mp3",
         "tts_text": "omen sceptre",
         "ssml_text": "<prosody rate='fast'>omen sceptre</prosody>"
@@ -1210,76 +1630,6 @@
         "ssml_text": "<prosody rate='fast'>wrath sceptre</prosody>"
     },
     {
-        "path": "basetypes/shields/ancestor tower shield.mp3",
-        "tts_text": "ancestor tower shield",
-        "ssml_text": "<prosody rate='fast'>ancestor tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/barricade tower shield.mp3",
-        "tts_text": "barricade tower shield",
-        "ssml_text": "<prosody rate='fast'>barricade tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/braced tower shield.mp3",
-        "tts_text": "braced tower shield",
-        "ssml_text": "<prosody rate='fast'>braced tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/bulwark tower shield.mp3",
-        "tts_text": "bulwark tower shield",
-        "ssml_text": "<prosody rate='fast'>bulwark tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/crucible tower shield.mp3",
-        "tts_text": "crucible tower shield",
-        "ssml_text": "<prosody rate='fast'>crucible tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/effigial tower shield.mp3",
-        "tts_text": "effigial tower shield",
-        "ssml_text": "<prosody rate='fast'>effigial tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/goldworked tower shield.mp3",
-        "tts_text": "goldworked tower shield",
-        "ssml_text": "<prosody rate='fast'>goldworked tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/heraldric tower shield.mp3",
-        "tts_text": "heraldric tower shield",
-        "ssml_text": "<prosody rate='fast'>heraldric tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/noble tower shield.mp3",
-        "tts_text": "noble tower shield",
-        "ssml_text": "<prosody rate='fast'>noble tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/painted tower shield.mp3",
-        "tts_text": "painted tower shield",
-        "ssml_text": "<prosody rate='fast'>painted tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/rampart tower shield.mp3",
-        "tts_text": "rampart tower shield",
-        "ssml_text": "<prosody rate='fast'>rampart tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/royal tower shield.mp3",
-        "tts_text": "royal tower shield",
-        "ssml_text": "<prosody rate='fast'>royal tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/splintered tower shield.mp3",
-        "tts_text": "splintered tower shield",
-        "ssml_text": "<prosody rate='fast'>splintered tower shield</prosody>"
-    },
-    {
-        "path": "basetypes/shields/stone tower shield.mp3",
-        "tts_text": "stone tower shield",
-        "ssml_text": "<prosody rate='fast'>stone tower shield</prosody>"
-    },
-    {
         "path": "basetypes/silver key.mp3",
         "tts_text": "silver key",
         "ssml_text": "<prosody rate='fast'>silver key</prosody>"
@@ -1290,9 +1640,9 @@
         "ssml_text": "<prosody rate='fast'>barbed spear</prosody>"
     },
     {
-        "path": "basetypes/spears/branched spear.mp3",
-        "tts_text": "branched spear",
-        "ssml_text": "<prosody rate='fast'>branched spear</prosody>"
+        "path": "basetypes/spears/bladed spear.mp3",
+        "tts_text": "bladed spear",
+        "ssml_text": "<prosody rate='fast'>bladed spear</prosody>"
     },
     {
         "path": "basetypes/spears/broad spear.mp3",
@@ -1330,11 +1680,6 @@
         "ssml_text": "<prosody rate='fast'>ironhead spear</prosody>"
     },
     {
-        "path": "basetypes/spears/jagged spear.mp3",
-        "tts_text": "jagged spear",
-        "ssml_text": "<prosody rate='fast'>jagged spear</prosody>"
-    },
-    {
         "path": "basetypes/spears/massive spear.mp3",
         "tts_text": "massive spear",
         "ssml_text": "<prosody rate='fast'>massive spear</prosody>"
@@ -1343,6 +1688,16 @@
         "path": "basetypes/spears/seaglass spear.mp3",
         "tts_text": "seaglass spear",
         "ssml_text": "<prosody rate='fast'>seaglass spear</prosody>"
+    },
+    {
+        "path": "basetypes/spears/striking spear.mp3",
+        "tts_text": "striking spear",
+        "ssml_text": "<prosody rate='fast'>striking spear</prosody>"
+    },
+    {
+        "path": "basetypes/spears/temple spear.mp3",
+        "tts_text": "temple spear",
+        "ssml_text": "<prosody rate='fast'>temple spear</prosody>"
     },
     {
         "path": "basetypes/spears/war spear.mp3",
@@ -1365,6 +1720,11 @@
         "ssml_text": "<prosody rate='fast'>chiming staff</prosody>"
     },
     {
+        "path": "basetypes/staves/druidic staff.mp3",
+        "tts_text": "druidic staff",
+        "ssml_text": "<prosody rate='fast'>druidic staff</prosody>"
+    },
+    {
         "path": "basetypes/staves/gelid staff.mp3",
         "tts_text": "gelid staff",
         "ssml_text": "<prosody rate='fast'>gelid staff</prosody>"
@@ -1383,6 +1743,11 @@
         "path": "basetypes/staves/reaping staff.mp3",
         "tts_text": "reaping staff",
         "ssml_text": "<prosody rate='fast'>reaping staff</prosody>"
+    },
+    {
+        "path": "basetypes/staves/rending staff.mp3",
+        "tts_text": "rending staff",
+        "ssml_text": "<prosody rate='fast'>rending staff</prosody>"
     },
     {
         "path": "basetypes/staves/roaring staff.mp3",
@@ -1415,11 +1780,6 @@
         "ssml_text": "<prosody rate='fast'>condemned talisman</prosody>"
     },
     {
-        "path": "basetypes/talismans/cruel talisman.mp3",
-        "tts_text": "cruel talisman",
-        "ssml_text": "<prosody rate='fast'>cruel talisman</prosody>"
-    },
-    {
         "path": "basetypes/talismans/familial talisman.mp3",
         "tts_text": "familial talisman",
         "ssml_text": "<prosody rate='fast'>familial talisman</prosody>"
@@ -1428,16 +1788,6 @@
         "path": "basetypes/talismans/frenzied talisman.mp3",
         "tts_text": "frenzied talisman",
         "ssml_text": "<prosody rate='fast'>frenzied talisman</prosody>"
-    },
-    {
-        "path": "basetypes/talismans/fury talisman.mp3",
-        "tts_text": "fury talisman",
-        "ssml_text": "<prosody rate='fast'>fury talisman</prosody>"
-    },
-    {
-        "path": "basetypes/talismans/howling talisman.mp3",
-        "tts_text": "howling talisman",
-        "ssml_text": "<prosody rate='fast'>howling talisman</prosody>"
     },
     {
         "path": "basetypes/talismans/lumbering talisman.mp3",
@@ -1460,6 +1810,11 @@
         "ssml_text": "<prosody rate='fast'>rabid talisman</prosody>"
     },
     {
+        "path": "basetypes/talismans/roaring talisman.mp3",
+        "tts_text": "roaring talisman",
+        "ssml_text": "<prosody rate='fast'>roaring talisman</prosody>"
+    },
+    {
         "path": "basetypes/talismans/vicious talisman.mp3",
         "tts_text": "vicious talisman",
         "ssml_text": "<prosody rate='fast'>vicious talisman</prosody>"
@@ -1468,6 +1823,206 @@
         "path": "basetypes/talismans/voltfang talisman.mp3",
         "tts_text": "voltfang talisman",
         "ssml_text": "<prosody rate='fast'>voltfang talisman</prosody>"
+    },
+    {
+        "path": "basetypes/talismans/wingbeat talisman.mp3",
+        "tts_text": "wingbeat talisman",
+        "ssml_text": "<prosody rate='fast'>wingbeat talisman</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/ancestor tower shield.mp3",
+        "tts_text": "ancestor tower shield",
+        "ssml_text": "<prosody rate='fast'>ancestor tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/barricade tower shield.mp3",
+        "tts_text": "barricade tower shield",
+        "ssml_text": "<prosody rate='fast'>barricade tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/blacksteel tower shield.mp3",
+        "tts_text": "blacksteel tower shield",
+        "ssml_text": "<prosody rate='fast'>blacksteel tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/braced tower shield.mp3",
+        "tts_text": "braced tower shield",
+        "ssml_text": "<prosody rate='fast'>braced tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/crucible tower shield.mp3",
+        "tts_text": "crucible tower shield",
+        "ssml_text": "<prosody rate='fast'>crucible tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/defiant tower shield.mp3",
+        "tts_text": "defiant tower shield",
+        "ssml_text": "<prosody rate='fast'>defiant tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/effigial tower shield.mp3",
+        "tts_text": "effigial tower shield",
+        "ssml_text": "<prosody rate='fast'>effigial tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/fortress tower shield.mp3",
+        "tts_text": "fortress tower shield",
+        "ssml_text": "<prosody rate='fast'>fortress tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/heraldric tower shield.mp3",
+        "tts_text": "heraldric tower shield",
+        "ssml_text": "<prosody rate='fast'>heraldric tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/painted tower shield.mp3",
+        "tts_text": "painted tower shield",
+        "ssml_text": "<prosody rate='fast'>painted tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/phalanx tower shield.mp3",
+        "tts_text": "phalanx tower shield",
+        "ssml_text": "<prosody rate='fast'>phalanx tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/rampart tower shield.mp3",
+        "tts_text": "rampart tower shield",
+        "ssml_text": "<prosody rate='fast'>rampart tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/royal tower shield.mp3",
+        "tts_text": "royal tower shield",
+        "ssml_text": "<prosody rate='fast'>royal tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/splintered tower shield.mp3",
+        "tts_text": "splintered tower shield",
+        "ssml_text": "<prosody rate='fast'>splintered tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/stone tower shield.mp3",
+        "tts_text": "stone tower shield",
+        "ssml_text": "<prosody rate='fast'>stone tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/tawhoan tower shield.mp3",
+        "tts_text": "tawhoan tower shield",
+        "ssml_text": "<prosody rate='fast'>tawhoan tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/tower shields/vaal tower shield.mp3",
+        "tts_text": "vaal tower shield",
+        "ssml_text": "<prosody rate='fast'>vaal tower shield</prosody>"
+    },
+    {
+        "path": "basetypes/traps/amphora trap.mp3",
+        "tts_text": "amphora trap",
+        "ssml_text": "<prosody rate='fast'>amphora trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/arsonists trap.mp3",
+        "tts_text": "arsonist's trap",
+        "ssml_text": "<prosody rate='fast'>arsonist's trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/basket trap.mp3",
+        "tts_text": "basket trap",
+        "ssml_text": "<prosody rate='fast'>basket trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/bladed trap.mp3",
+        "tts_text": "bladed trap",
+        "ssml_text": "<prosody rate='fast'>bladed trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/brazier trap.mp3",
+        "tts_text": "brazier trap",
+        "ssml_text": "<prosody rate='fast'>brazier trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/clamping trap.mp3",
+        "tts_text": "clamping trap",
+        "ssml_text": "<prosody rate='fast'>clamping trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/clay trap.mp3",
+        "tts_text": "clay trap",
+        "ssml_text": "<prosody rate='fast'>clay trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/clockwork trap.mp3",
+        "tts_text": "clockwork trap",
+        "ssml_text": "<prosody rate='fast'>clockwork trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/conduit trap.mp3",
+        "tts_text": "conduit trap",
+        "ssml_text": "<prosody rate='fast'>conduit trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/heavy trap.mp3",
+        "tts_text": "heavy trap",
+        "ssml_text": "<prosody rate='fast'>heavy trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/hook trap.mp3",
+        "tts_text": "hook trap",
+        "ssml_text": "<prosody rate='fast'>hook trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/jaw trap.mp3",
+        "tts_text": "jaw trap",
+        "ssml_text": "<prosody rate='fast'>jaw trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/lead trap.mp3",
+        "tts_text": "lead trap",
+        "ssml_text": "<prosody rate='fast'>lead trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/lethal trap.mp3",
+        "tts_text": "lethal trap",
+        "ssml_text": "<prosody rate='fast'>lethal trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/masterwork trap.mp3",
+        "tts_text": "masterwork trap",
+        "ssml_text": "<prosody rate='fast'>masterwork trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/mechanised trap.mp3",
+        "tts_text": "mechanised trap",
+        "ssml_text": "<prosody rate='fast'>mechanised trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/medallion trap.mp3",
+        "tts_text": "medallion trap",
+        "ssml_text": "<prosody rate='fast'>medallion trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/refined trap.mp3",
+        "tts_text": "refined trap",
+        "ssml_text": "<prosody rate='fast'>refined trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/snare trap.mp3",
+        "tts_text": "snare trap",
+        "ssml_text": "<prosody rate='fast'>snare trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/spike trap.mp3",
+        "tts_text": "spike trap",
+        "ssml_text": "<prosody rate='fast'>spike trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/urn trap.mp3",
+        "tts_text": "urn trap",
+        "ssml_text": "<prosody rate='fast'>urn trap</prosody>"
+    },
+    {
+        "path": "basetypes/traps/voltaic trap.mp3",
+        "tts_text": "voltaic trap",
+        "ssml_text": "<prosody rate='fast'>voltaic trap</prosody>"
     },
     {
         "path": "basetypes/wands/attuned wand.mp3",
@@ -1485,9 +2040,19 @@
         "ssml_text": "<prosody rate='fast'>dueling wand</prosody>"
     },
     {
+        "path": "basetypes/wands/frigid wand.mp3",
+        "tts_text": "frigid wand",
+        "ssml_text": "<prosody rate='fast'>frigid wand</prosody>"
+    },
+    {
         "path": "basetypes/wands/galvanic wand.mp3",
         "tts_text": "galvanic wand",
         "ssml_text": "<prosody rate='fast'>galvanic wand</prosody>"
+    },
+    {
+        "path": "basetypes/wands/searing wand.mp3",
+        "tts_text": "searing wand",
+        "ssml_text": "<prosody rate='fast'>searing wand</prosody>"
     },
     {
         "path": "basetypes/wands/siphoning wand.mp3",
@@ -1915,6 +2480,16 @@
         "ssml_text": "<prosody rate='fast'>time lost jewel</prosody>"
     },
     {
+        "path": "classes/talisman magic.mp3",
+        "tts_text": "magic talisman",
+        "ssml_text": "<prosody rate='fast'>magic talisman</prosody>"
+    },
+    {
+        "path": "classes/talisman rare.mp3",
+        "tts_text": "rare talisman",
+        "ssml_text": "<prosody rate='fast'>rare talisman</prosody>"
+    },
+    {
         "path": "classes/tower shield magic.mp3",
         "tts_text": "magic tower shield",
         "ssml_text": "<prosody rate='fast'>magic tower shield</prosody>"
@@ -2053,6 +2628,96 @@
         "path": "currency/abyss/preserved rib.mp3",
         "tts_text": "preserved rib",
         "ssml_text": "<prosody rate='fast'>preserved rib</prosody>"
+    },
+    {
+        "path": "currency/conquerors/auric gold.mp3",
+        "tts_text": "auric gold",
+        "ssml_text": "<prosody rate='fast'>auric gold</prosody>"
+    },
+    {
+        "path": "currency/conquerors/bloodvial of eldra.mp3",
+        "tts_text": "bloodvial of eldra",
+        "ssml_text": "<prosody rate='fast'>bloodvial of eldra</prosody>"
+    },
+    {
+        "path": "currency/conquerors/bloodvial of komaki.mp3",
+        "tts_text": "bloodvial of komaki",
+        "ssml_text": "<prosody rate='fast'>bloodvial of komaki</prosody>"
+    },
+    {
+        "path": "currency/conquerors/bloodvial of rithva.mp3",
+        "tts_text": "bloodvial of rithva",
+        "ssml_text": "<prosody rate='fast'>bloodvial of rithva</prosody>"
+    },
+    {
+        "path": "currency/conquerors/bloodvial of sevira.mp3",
+        "tts_text": "bloodvial of sevira",
+        "ssml_text": "<prosody rate='fast'>bloodvial of sevira</prosody>"
+    },
+    {
+        "path": "currency/conquerors/crimson copper.mp3",
+        "tts_text": "crimson copper",
+        "ssml_text": "<prosody rate='fast'>crimson copper</prosody>"
+    },
+    {
+        "path": "currency/conquerors/crimson iron.mp3",
+        "tts_text": "crimson iron",
+        "ssml_text": "<prosody rate='fast'>crimson iron</prosody>"
+    },
+    {
+        "path": "currency/conquerors/crimson leather.mp3",
+        "tts_text": "crimson leather",
+        "ssml_text": "<prosody rate='fast'>crimson leather</prosody>"
+    },
+    {
+        "path": "currency/conquerors/crimson silver.mp3",
+        "tts_text": "crimson silver",
+        "ssml_text": "<prosody rate='fast'>crimson silver</prosody>"
+    },
+    {
+        "path": "currency/conquerors/eternal gold.mp3",
+        "tts_text": "eternal gold",
+        "ssml_text": "<prosody rate='fast'>eternal gold</prosody>"
+    },
+    {
+        "path": "currency/conquerors/incurable hide.mp3",
+        "tts_text": "incurable hide",
+        "ssml_text": "<prosody rate='fast'>incurable hide</prosody>"
+    },
+    {
+        "path": "currency/conquerors/mark of silas.mp3",
+        "tts_text": "mark of silas",
+        "ssml_text": "<prosody rate='fast'>mark of silas</prosody>"
+    },
+    {
+        "path": "currency/conquerors/raw bloodstone.mp3",
+        "tts_text": "raw bloodstone",
+        "ssml_text": "<prosody rate='fast'>raw bloodstone</prosody>"
+    },
+    {
+        "path": "currency/conquerors/sanguine iron.mp3",
+        "tts_text": "sanguine iron",
+        "ssml_text": "<prosody rate='fast'>sanguine iron</prosody>"
+    },
+    {
+        "path": "currency/conquerors/scarlet hide.mp3",
+        "tts_text": "scarlet hide",
+        "ssml_text": "<prosody rate='fast'>scarlet hide</prosody>"
+    },
+    {
+        "path": "currency/conquerors/sovereign iron.mp3",
+        "tts_text": "sovereign iron",
+        "ssml_text": "<prosody rate='fast'>sovereign iron</prosody>"
+    },
+    {
+        "path": "currency/conquerors/undying hide.mp3",
+        "tts_text": "undying hide",
+        "ssml_text": "<prosody rate='fast'>undying hide</prosody>"
+    },
+    {
+        "path": "currency/conquerors/vermilion gold.mp3",
+        "tts_text": "vermilion gold",
+        "ssml_text": "<prosody rate='fast'>vermilion gold</prosody>"
     },
     {
         "path": "currency/expedition/verisium.mp3",
@@ -2280,6 +2945,16 @@
         "ssml_text": "<prosody rate='fast'>runefathers alloy</prosody>"
     },
     {
+        "path": "currency/gold/huge gold pile.mp3",
+        "tts_text": "huge gold",
+        "ssml_text": "<prosody rate='fast'>huge gold</prosody>"
+    },
+    {
+        "path": "currency/gold/large gold pile.mp3",
+        "tts_text": "large gold",
+        "ssml_text": "<prosody rate='fast'>large gold</prosody>"
+    },
+    {
         "path": "currency/omens/omen of abyssal echoes.mp3",
         "tts_text": "omen of abyssal echoes",
         "ssml_text": "<prosody rate='fast'>omen of abyssal echoes</prosody>"
@@ -2308,21 +2983,6 @@
         "path": "currency/omens/omen of chance.mp3",
         "tts_text": "omen of chance",
         "ssml_text": "<prosody rate='fast'>omen of chance</prosody>"
-    },
-    {
-        "path": "currency/omens/omen of chaotic monsters.mp3",
-        "tts_text": "omen of chaotic monsters",
-        "ssml_text": "<prosody rate='fast'>omen of chaotic monsters</prosody>"
-    },
-    {
-        "path": "currency/omens/omen of chaotic quantity.mp3",
-        "tts_text": "omen of chaotic quantity",
-        "ssml_text": "<prosody rate='fast'>omen of chaotic quantity</prosody>"
-    },
-    {
-        "path": "currency/omens/omen of chaotic rarity.mp3",
-        "tts_text": "omen of chaotic rarity",
-        "ssml_text": "<prosody rate='fast'>omen of chaotic rarity</prosody>"
     },
     {
         "path": "currency/omens/omen of dextral annulment.mp3",
@@ -2621,7 +3281,7 @@
     },
     {
         "path": "currency/orb of augmentation.mp3",
-        "tts_text": "augmentation",
+        "tts_text": "augment",
         "ssml_text": ""
     },
     {
@@ -2631,7 +3291,7 @@
     },
     {
         "path": "currency/orb of transmutation.mp3",
-        "tts_text": "transmutation",
+        "tts_text": "transmute",
         "ssml_text": ""
     },
     {
