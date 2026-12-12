@@ -2170,6 +2170,26 @@
         "ssml_text": "<prosody rate='fast'>rare <say-as interpret-as='characters'>2h</say-as> mace</prosody>"
     },
     {
+        "path": "classes/1h sword magic.mp3",
+        "tts_text": "magic 1 h sword",
+        "ssml_text": "<prosody rate='fast'>magic <say-as interpret-as='characters'>1h</say-as> sword</prosody>"
+    },
+    {
+        "path": "classes/1h sword rare.mp3",
+        "tts_text": "rare 1 h sword",
+        "ssml_text": "<prosody rate='fast'>rare <say-as interpret-as='characters'>1h</say-as> sword</prosody>"
+    },
+    {
+        "path": "classes/2h sword magic.mp3",
+        "tts_text": "magic 2 h sword",
+        "ssml_text": "<prosody rate='fast'>magic <say-as interpret-as='characters'>2h</say-as> sword</prosody>"
+    },
+    {
+        "path": "classes/2h sword rare.mp3",
+        "tts_text": "rare 2 h sword",
+        "ssml_text": "<prosody rate='fast'>rare <say-as interpret-as='characters'>2h</say-as> sword</prosody>"
+    },
+    {
         "path": "classes/amulet.mp3",
         "tts_text": "amulet",
         "ssml_text": ""
@@ -2463,16 +2483,6 @@
         "path": "classes/staff rare.mp3",
         "tts_text": "rare staff",
         "ssml_text": "<prosody rate='fast'>rare staff</prosody>"
-    },
-    {
-        "path": "classes/sword magic.mp3",
-        "tts_text": "magic sword",
-        "ssml_text": "<prosody rate='fast'>magic sword</prosody>"
-    },
-    {
-        "path": "classes/sword rare.mp3",
-        "tts_text": "rare sword",
-        "ssml_text": "<prosody rate='fast'>rare sword</prosody>"
     },
     {
         "path": "classes/time lost jewel.mp3",
